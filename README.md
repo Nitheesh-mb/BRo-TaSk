@@ -33,13 +33,6 @@ A modern **Full Stack Task Management Application** built with the **MERN Stack*
 
 ## 🚀 Getting Started
 
-### Clone the repository
-
-```bash
-git clone https://github.com/your-username/taskflow.git
-cd taskflow
-```
-
 ### Install dependencies
 
 ```bash
